@@ -163,3 +163,4 @@ python scripts/train_model.py --data-dir /path/to/dataset --epochs-head 3 --epoc
 - Post-hoc probability calibration (e.g., temperature scaling) and explicit out-of-distribution detection.
 - Ophthalmologist-annotated region alignment checks for Grad-CAM / interpretability evaluation.
 - Support for multi-label co-occurring eye conditions and standardized clinical fundus quality scoring.
+# Drishti

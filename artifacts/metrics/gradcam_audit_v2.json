@@ -1,0 +1,48 @@
+{
+  "model_path": "artifacts/checkpoints/best_model.pt",
+  "preprocess": "v2",
+  "num_test_images": 631,
+  "outer_ring_radius_threshold": 0.8,
+  "interpretation": "1.0 = uniform attention; > 1.0 = edge-biased; < 1.0 = center-focused",
+  "overall": {
+    "mean_outer_ring_ratio": 0.5591,
+    "median_outer_ring_ratio": 0.5532,
+    "mean_energy_share": 0.3231,
+    "mean_area_share": 0.5783,
+    "pct_edge_biased_gt_1": 0.79
+  },
+  "per_class": {
+    "cataract": {
+      "count": 156,
+      "mean_outer_ring_ratio": 0.5747,
+      "median_outer_ring_ratio": 0.5617,
+      "mean_energy_share": 0.3342,
+      "mean_area_share": 0.5818,
+      "pct_edge_biased_gt_1": 0.0
+    },
+    "diabetic_retinopathy": {
+      "count": 164,
+      "mean_outer_ring_ratio": 0.5751,
+      "median_outer_ring_ratio": 0.5527,
+      "mean_energy_share": 0.3306,
+      "mean_area_share": 0.5749,
+      "pct_edge_biased_gt_1": 1.22
+    },
+    "glaucoma": {
+      "count": 150,
+      "mean_outer_ring_ratio": 0.5029,
+      "median_outer_ring_ratio": 0.4693,
+      "mean_energy_share": 0.2922,
+      "mean_area_share": 0.5817,
+      "pct_edge_biased_gt_1": 0.0
+    },
+    "normal": {
+      "count": 161,
+      "mean_outer_ring_ratio": 0.58,
+      "median_outer_ring_ratio": 0.5764,
+      "mean_energy_share": 0.3335,
+      "mean_area_share": 0.575,
+      "pct_edge_biased_gt_1": 1.86
+    }
+  }
+}

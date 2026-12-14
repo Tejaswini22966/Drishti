@@ -1,0 +1,93 @@
+{
+  "dataset_root": "Data/raw/dataset",
+  "raw_counts": {
+    "cataract": 1038,
+    "diabetic_retinopathy": 1098,
+    "glaucoma": 1007,
+    "normal": 1074
+  },
+  "total_raw": 4217,
+  "corrupt_files": [],
+  "corrupt_count": 0,
+  "duplicates_removed": {
+    "cataract": 0,
+    "diabetic_retinopathy": 0,
+    "glaucoma": 2,
+    "normal": 0
+  },
+  "total_duplicates_removed": 2,
+  "cross_class_duplicates": [
+    {
+      "kept_filepath": "cataract/1415_right.jpg",
+      "kept_class": "cataract",
+      "removed_filepath": "glaucoma/1415_right.jpg",
+      "removed_class": "glaucoma"
+    },
+    {
+      "kept_filepath": "cataract/625_left.jpg",
+      "kept_class": "cataract",
+      "removed_filepath": "glaucoma/625_left.jpg",
+      "removed_class": "glaucoma"
+    }
+  ],
+  "clean_counts": {
+    "cataract": 1038,
+    "diabetic_retinopathy": 1098,
+    "glaucoma": 1005,
+    "normal": 1074
+  },
+  "total_clean": 4215,
+  "filename_id_pattern_counts": {
+    "cataract": {
+      "total": 1038,
+      "matched_id_pattern": 298,
+      "unmatched": 740
+    },
+    "diabetic_retinopathy": {
+      "total": 1098,
+      "matched_id_pattern": 1098,
+      "unmatched": 0
+    },
+    "glaucoma": {
+      "total": 1005,
+      "matched_id_pattern": 304,
+      "unmatched": 701
+    },
+    "normal": {
+      "total": 1074,
+      "matched_id_pattern": 1074,
+      "unmatched": 0
+    }
+  },
+  "unique_filename_ids": 1539,
+  "splits": {
+    "train": {
+      "total": 2952,
+      "by_class": {
+        "cataract": 726,
+        "diabetic_retinopathy": 770,
+        "glaucoma": 704,
+        "normal": 752
+      }
+    },
+    "val": {
+      "total": 632,
+      "by_class": {
+        "cataract": 156,
+        "diabetic_retinopathy": 164,
+        "glaucoma": 151,
+        "normal": 161
+      }
+    },
+    "test": {
+      "total": 631,
+      "by_class": {
+        "cataract": 156,
+        "diabetic_retinopathy": 164,
+        "glaucoma": 150,
+        "normal": 161
+      }
+    }
+  },
+  "note": "Splitting is based on filename IDs (<number>_left / <number>_right), which are assumed to be patient identifiers. Files without that pattern are treated as individual groups, so complete patient-level separation across all images cannot be guaranteed."
+}

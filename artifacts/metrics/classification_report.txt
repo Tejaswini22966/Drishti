@@ -1,0 +1,16 @@
+Drishti - Held-Out Test Split Evaluation
+Samples evaluated: 631 (subset=0)
+Accuracy: 0.8859 | Macro F1: 0.8853 | Weighted F1: 0.8851 | Macro ROC-AUC: 0.979727
+
+                      precision    recall  f1-score   support
+
+            Cataract     0.9557    0.9679    0.9618       156
+Diabetic Retinopathy     0.8889    0.9268    0.9075       164
+            Glaucoma     0.8667    0.8667    0.8667       150
+              Normal     0.8289    0.7826    0.8051       161
+
+            accuracy                         0.8859       631
+           macro avg     0.8850    0.8860    0.8853       631
+        weighted avg     0.8848    0.8859    0.8851       631
+
+IMPORTANT: These evaluation results apply to this held-out dataset split only and do NOT represent clinical performance or clinical validation.

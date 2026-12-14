@@ -1,0 +1,26 @@
+{
+  "classes": [
+    "cataract",
+    "diabetic_retinopathy",
+    "glaucoma",
+    "normal"
+  ],
+  "class_to_idx": {
+    "cataract": 0,
+    "diabetic_retinopathy": 1,
+    "glaucoma": 2,
+    "normal": 3
+  },
+  "idx_to_class": {
+    "0": "cataract",
+    "1": "diabetic_retinopathy",
+    "2": "glaucoma",
+    "3": "normal"
+  },
+  "display_names": {
+    "cataract": "Cataract",
+    "diabetic_retinopathy": "Diabetic Retinopathy",
+    "glaucoma": "Glaucoma",
+    "normal": "Normal"
+  }
+}

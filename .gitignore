@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Dataset & large checkpoints
+Data/
+data/
+artifacts/checkpoints/*.pt
+artifacts/v1_baseline/checkpoints/*.pt
+*.log
+*.zip
+
+# Streamlit secrets
+.streamlit/secrets.toml
+demo_test_images/
+drishti_project_backup/

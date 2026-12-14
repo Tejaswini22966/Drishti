@@ -1,0 +1,75 @@
+{
+  "num_samples": 631,
+  "subset": 0,
+  "accuracy": 0.885895,
+  "macro_f1": 0.885256,
+  "weighted_f1": 0.885079,
+  "macro_roc_auc": 0.979727,
+  "per_class": {
+    "cataract": {
+      "display_name": "Cataract",
+      "precision": 0.955696,
+      "recall": 0.967949,
+      "f1": 0.961783,
+      "support": 156,
+      "roc_auc": 0.998772
+    },
+    "diabetic_retinopathy": {
+      "display_name": "Diabetic Retinopathy",
+      "precision": 0.888889,
+      "recall": 0.926829,
+      "f1": 0.907463,
+      "support": 164,
+      "roc_auc": 0.984815
+    },
+    "glaucoma": {
+      "display_name": "Glaucoma",
+      "precision": 0.866667,
+      "recall": 0.866667,
+      "f1": 0.866667,
+      "support": 150,
+      "roc_auc": 0.977769
+    },
+    "normal": {
+      "display_name": "Normal",
+      "precision": 0.828947,
+      "recall": 0.782609,
+      "f1": 0.805112,
+      "support": 161,
+      "roc_auc": 0.957553
+    }
+  },
+  "confusion_matrix": [
+    [
+      151,
+      1,
+      2,
+      2
+    ],
+    [
+      1,
+      152,
+      0,
+      11
+    ],
+    [
+      2,
+      5,
+      130,
+      13
+    ],
+    [
+      4,
+      13,
+      18,
+      126
+    ]
+  ],
+  "class_names": [
+    "cataract",
+    "diabetic_retinopathy",
+    "glaucoma",
+    "normal"
+  ],
+  "note": "These evaluation results apply to this held-out dataset split only and do NOT represent clinical performance or clinical validation."
+}
